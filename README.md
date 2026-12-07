@@ -30,4 +30,4 @@ This project will:
 - Future Plans:
   - Expand the DB to include exit record reporting (Expand the I-94 record to amend exit date to AdmitUntil, and add an ActualExit(ExitDate proper) for when a traveler exited)
     - This would permit a reasonable view for overstays and the analysis of potential inadmissibility for future entries in context of the INA or immigration benefits.
-  - Create (first learn of course) a JavaFX version of the system to be friendlier to entering details of a flight and permit look up (PassportLookupResult) to expedite the admission process.
+  - Create a Vaadin-based version of the system to be friendlier to entering details of a flight and permit look up (PassportLookupResult) to expedite the admission process.
