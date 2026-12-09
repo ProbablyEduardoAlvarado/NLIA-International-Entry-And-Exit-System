@@ -1,5 +1,18 @@
-This is a jointed project for CST-222: Computer Architecture and Assembly (Java Frontend), and CST-204: Database Management Systems (PostgreSQL backend).
-This project creates a frontend for the database and to simulate the admission of an international arrival presenting themselves for inspection at U.S. Customs and Border Protection checkpoint in an Airport.
+NLIA – International Entry and Exit System
+
+Project Overview
+
+The NLIA International Entry and Exit System is an independently developed, database-driven Java application designed to simulate international passenger processing and immigration records management using fictional data.
+
+The project was developed to integrate the requirements of two computer science courses at Union College:
+
+CST-222: Java application front-end development, user interaction, input validation, and application functionality.
+
+CST-204: PostgreSQL database back-end development, relational database architecture, SQL queries, database functions, and reporting.
+
+Both components were independently designed and developed by Eduardo Antonio Alvarado Jr. and integrated into a unified application.
+
+The project demonstrates the practical application of software development, relational database design, data integrity, remote database connectivity, and automated reporting.
 
 This project is not affiliated with CBP or any governmental entity nor should any use of its name and actions constitute an opinion, representation, or endorsement.  All names, A-Numbers, data, and uses are purely fictional and any connection is merely coincidental.
 
